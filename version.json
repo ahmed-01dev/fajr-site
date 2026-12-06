@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "19.0",
-  "downloadUrl": "https://www.mediafire.com/file/m3z3024072o34a2/fajr-v19.apk/file",
-  "notes": "FAJR v19 — full audit fixes (126,831,106 bytes)."
+  "versionCode": 21,
+  "versionName": "21.0",
+  "downloadUrl": "https://www.mediafire.com/file/dixono7y2z0jekd/fajr-v21.apk/file",
+  "notes": "FAJR v21 — expert panel: tonight wake loop, minor safety, guest mode, Hanafi/high-latitude accuracy, 38.5MB (was 126.9MB)."
 }
