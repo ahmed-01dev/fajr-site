@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "17.0",
-  "downloadUrl": "https://www.mediafire.com/file/zuk0eunzvm4sq3d/fajr-v17.apk/file",
-  "notes": "FAJR v17 \u2014 qibla fix: Kaaba on the compass ring at the qibla bearing, mirrored-direction bug fixed, magnetic declination correction (157,485,759 bytes)."
+  "versionCode": 18,
+  "versionName": "18.0",
+  "downloadUrl": "https://www.mediafire.com/file/hcnf6wt161l0c0i/fajr-v18.apk/file",
+  "notes": "FAJR v18 — crash fix: app opens even if 3D/WebGL fails (157,485,759 bytes)."
 }
