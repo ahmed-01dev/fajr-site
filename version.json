@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "16.0",
-  "downloadUrl": "https://www.mediafire.com/file/dwrrubq7ekmuyji/fajr-v16.apk/file",
-  "notes": "FAJR v16 — 3D models: Kaaba qibla compass, rank shield, moon phase, mosque onboarding, 3D bottom nav (157,485,759 bytes)."
+  "versionCode": 17,
+  "versionName": "17.0",
+  "downloadUrl": "https://www.mediafire.com/file/zuk0eunzvm4sq3d/fajr-v17.apk/file",
+  "notes": "FAJR v17 \u2014 qibla fix: Kaaba on the compass ring at the qibla bearing, mirrored-direction bug fixed, magnetic declination correction (157,485,759 bytes)."
 }
