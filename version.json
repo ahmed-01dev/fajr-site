@@ -1,6 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "21.0",
-  "downloadUrl": "https://www.mediafire.com/file/dixono7y2z0jekd/fajr-v21.apk/file",
-  "notes": "FAJR v21 — expert panel: tonight wake loop, minor safety, guest mode, Hanafi/high-latitude accuracy, 38.5MB (was 126.9MB)."
+  "_coordinator": "Fill downloadUrl (GitHub Release v23 APK), mirrorUrl (MediaFire v23), sizeBytes and sha256 with final v23 values before publishing. Client reads versionCode/versionName/downloadUrl/notes; extra fields are ignored.",
+  "versionCode": 23,
+  "versionName": "23.0",
+  "downloadUrl": "https://www.mediafire.com/file/x5ly86ye74gr8wo/fajr-v23.apk/file",
+  "mirrorUrl": "https://www.mediafire.com/file/x5ly86ye74gr8wo/fajr-v23.apk/file",
+  "sizeBytes": 38714519,
+  "sha256": "85d418df7c8b801c1c473f18bac1a563adaf2733012e02da55599c401e84d75b",
+  "notes": "FAJR v23 — بطل الجمعة الأسبوعي + نشر الصور والفيديوهات في المنشورات والقصص. الحجم حوالي 37 ميجا."
 }
